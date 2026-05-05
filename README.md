@@ -19,3 +19,7 @@ A technical demonstration of a **custom Linked List implementation** used to man
 * **`Airport.h / .cpp`**: Defines the data node, encapsulating geographic and identifier data.
 * **`Navigator.h / .cpp`**: The primary engine managing the user interface, file parsing, and distance aggregation.
 * **`proj3.cpp`**: The entry point that initializes the Navigator system.
+
+***
+
+**Note:** This project was developed as part of the **CMSC 202: Computer Science II** curriculum at **UMBC**. While the core engine and data structures were independently developed, the initial project architecture and data files were provided as part of the coursework.
